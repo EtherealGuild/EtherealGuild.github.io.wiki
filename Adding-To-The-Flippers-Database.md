@@ -1,9 +1,11 @@
 ## The Basics
 Before you start editing you're going to need a GitHub account, setting that up should be easy. After that you can edit the "Known Flippers Database" page and add a few new lines, these lines will follow the following format, anything in `<these>` is a variable in which you must define.
 
+`
 <username>
 * ID: <player id>
 * Date: <current date (mm/dd/yyyy)>
+`
 
 ## What Is Required?
 Getting the username and the date should be extremely easy and are required, however the player id is a little trickier. If you cannot manage to get the player id then feel free to skip it, though this will prevent us from knowing who the user is when they change their name.
