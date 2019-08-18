@@ -3,7 +3,7 @@ Before you start editing you're going to need a GitHub account, setting that up 
 
 
 ```
-<username>
+**<username>**
 * ID: <player id>
 * Date: <current date (mm/dd/yyyy)>
 ```
