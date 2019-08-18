@@ -6,7 +6,7 @@ Before you start editing you're going to need a GitHub account, setting that up 
 <username>
 * ID: <player id>
 * Date: <current date (mm/dd/yyyy)>
-`
+```
 
 ## What Is Required?
 Getting the username and the date should be extremely easy and are required, however the player id is a little trickier. If you cannot manage to get the player id then feel free to skip it, though this will prevent us from knowing who the user is when they change their name.
