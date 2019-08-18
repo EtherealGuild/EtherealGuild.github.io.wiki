@@ -17,7 +17,7 @@ Before doing anything, find a listing from the user on the market, now pull up t
 In the developer console you should now see something similar to what I am about to show, this is where you will find the player id.
 
 For this example we have zampa with a player id of 1.
-```
+```html
 <a data-player-id="1">
      <span class="chat-username">zampa</span>
 </a>
